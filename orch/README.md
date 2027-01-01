@@ -10,6 +10,7 @@ pnpm build
 pnpm orch up --dir /path/to/project              # runs `claude`
 pnpm orch up --dir /path/to/project --cmd codex
 pnpm orch up --cmd bash                          # try it without an agent
+pnpm orch up --cmd powershell                    # same, on Windows
 ```
 
 Open http://localhost:7777 and click the agent.
