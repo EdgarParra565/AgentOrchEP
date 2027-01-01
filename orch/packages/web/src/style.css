@@ -1,0 +1,11 @@
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background: #14171a; color: #dfe3e6; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { height: 100vh; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+h1 { font-size: 18px; margin: 0; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #2b3136; }
+th { color: #98a2aa; font-weight: 500; }
+tr.selected { background: #20262b; }
+button { background: none; border: 0; padding: 0; color: #7cc4ff; font: inherit; cursor: pointer; }
+.terminal { flex: 1; min-height: 0; background: #000; padding: 8px; }

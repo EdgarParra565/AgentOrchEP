@@ -1,0 +1,6 @@
+{
+  "name": "@orch/cli", "version": "0.0.1", "private": true, "type": "module",
+  "scripts": { "typecheck": "tsc" },
+  "dependencies": { "@orch/server": "workspace:*", "commander": "^12.0.0" },
+  "devDependencies": { "@types/node": "^22.0.0", "typescript": "^5.6.0" }
+}
